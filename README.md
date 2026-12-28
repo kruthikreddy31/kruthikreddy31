@@ -4,7 +4,7 @@
 
 # Hi 👋 I'm Kruthik Reddy
 
-### 💻 Computer Science Student | Aspiring Full Stack Developer | Machine Learning Enthusiast
+### 💻 Computer Science Student | Aspiring Full Stack  Web Developer | Machine Learning Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&center=true&vCenter=true&width=750&lines=Java+Developer;Full+Stack+Developer;Data+Structures+%26+Algorithms;Machine+Learning+Enthusiast;Open+Source+Contributor"/>
 
